@@ -1,9 +1,9 @@
 Some guys seem to be oblivious what to do with their hair so I'm writing down my experience of stuff I've tried and researched. No huge theoretical points on this one as I want to keep it practical.
 
 # Finding the cause of your hairloss
- 
+
 I am assuming you have androgenetic hairloss since alopecia arreata and other kinds are very easy to spot. With androgenetic hairloss we still have two different kinds which influence the way you should treat it. There is androgenetic hairloss that is only affected by strong androgens such as DHT and there is androgenetic hairloss that gets screwed even from Testosterone. The easiest way to test this is getting on Fin or Dut for at least a year and then judge if your situation improves as they block DHT but not T. This is another reason why I think everyone should at least -try- one of the two as there's no other way to find out which group you belong to.
- 
+
 # Decrease androgens locally and/or systemically
 
 This is the bread and butter of stopping the loss. If you've come to the conclusion that your hair is only affected by DHT then you should stay on Fin or Dut for convenience and for effectivity. If you lose hair even from T then you have to go with topical RU or CB, alternatives like oral Spiro or even oral Cyproterone Acetate should not be used because it will ruin your dick, your bones, your muscle, make you fat and feminized. Nobody who has taken this stuff orally has stuck to it in the end, except for the ones who actually wanted to be trannies.
